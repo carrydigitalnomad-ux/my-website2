@@ -1,6 +1,6 @@
-console.log("JS 已經連上");
+// 先聲明 const 變數 = 值;
+const myName = "凱睿";
 
-document.querySelector("#title").textContent = "我是王小明";
-document.querySelector("#intro").textContent = "白天上班，晚上學做網頁。";
-document.querySelector("#nav-name").textContent = "王小明";
-document.querySelector("#footer-name").textContent = "王小明";
+document.querySelector("#nav-name").textContent = myName;
+document.querySelector("#footer-name").textContent = myName;
+document.querySelector("#title").textContent = `${myName}的個人網站`;
