@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>我的個人網站</title>
+    <link rel="icon" href="./images/icon.svg" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+    <script src="./js/main.js" defer></script>
+  </head>
+  <body>
+    <!-- 導覽列：已經做好，今天不用改 -->
+    <nav class="navbar navbar-expand-md bg-white border-bottom sticky-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" id="nav-name" href="#">你的名字</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#siteNav"
+          aria-controls="siteNav"
+          aria-expanded="false"
+          aria-label="打開選單"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="siteNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#home">首頁</a></li>
+            <li class="nav-item"><a class="nav-link" href="#learning">最近在學</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <section id="home" class="container py-5">
+        <h1 id="title" class="display-4 fw-bold">我的個人網站</h1>
+        <p id="intro" class="fs-4">這裡之後會放一句自我介紹。</p>
+        <a class="btn btn-primary btn-lg" href="#learning">看我在學什麼</a>
+      </section>
+
+      <section id="learning" class="container py-5">
+        <h2 class="mb-4">最近在學</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100 p-4">
+              <h3>HTML</h3>
+              <p class="mb-0">把標題、段落和圖片放到網頁上。</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 p-4">
+              <h3>CSS</h3>
+              <p class="mb-0">調整顏色、字級和間距。</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 p-4">
+              <h3>Bootstrap</h3>
+              <p class="mb-0">讓版面在手機和電腦上都排得整齊。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 頁尾：已經做好，今天不用改 -->
+    <footer class="border-top py-4 mt-5">
+      <div class="container text-secondary">
+        © 2026 <span id="footer-name">你的名字</span>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
