@@ -13,6 +13,6 @@ const moreIntro = document.querySelector("#more-intro");
 function toggleIntro() {
     moreIntro.classList.toggle("d-none");
     console.log('moreIntro.classList: ', moreIntro.classList)
-}
+
 
 moreButton.addEventListener("click", toggleIntro);
